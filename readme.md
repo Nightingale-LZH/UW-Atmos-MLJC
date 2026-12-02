@@ -20,6 +20,9 @@ This is the collection of all the MLJC meeting materials.
 
 ### Autumn 2026
 
+- Disentangling the effects of sea surface temperature and CO2 in global machine learned weather-climate emulators
+  - `Leads`: **William Yik**, December 3
+  - `Paper`: Clark et al. (2026): <https://arxiv.org/pdf/2606.07928>
 - The most cited paper of the century is a brilliant hack
   - `Leads`: Watch Party, November 19
   - `Video`: Welch Labs (2026): <https://www.youtube.com/watch?v=QgH9sr7G13Q>
